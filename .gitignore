@@ -1,0 +1,52 @@
+# Virtual environments
+.venv/
+.venv_backup/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node.js
+node_modules/
+dist/
+.npm
+package-lock.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+.backend-*.log
+.backend-*.err.log
+
+# ========== PLAGIARISM-SENSITIVE FILES ==========
+# Training datasets (can be used for plagiarism)
+/dataset/*.csv
+!dataset/README.md
+
+# Trained models and artifacts
+/models/*.pkl
+/models/*.joblib
+/models/metrics.json
+
+# Model evaluation results and predictions
+/reports/
+/visualization/*.png
+
+# Frontend-copied metrics
+/frontend/public/model_metrics.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
