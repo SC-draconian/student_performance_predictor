@@ -128,7 +128,7 @@ def generate_student_dataset(rows: int = 1100, seed: int = 42) -> pd.DataFrame:
             "study_hours_per_week": study_hours.round(1),
             "assignments_score": assignments.round(1),
             "class_participation": participation.round(1),
-            "gpa": gpa.round(2),
+            "gpa": (gpa / 4.0).round(2),
             "quiz_average": quiz.round(1),
             "final_score": final_score.round(1),
         }

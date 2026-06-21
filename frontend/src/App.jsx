@@ -12,7 +12,7 @@ const initialForm = {
   study_hours_per_week: 12,
   assignments_score: 84,
   class_participation: 8,
-  gpa: 3.4,
+  gpa: 0.85,
   quiz_average: 82,
 }
 

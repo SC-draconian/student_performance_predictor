@@ -22,12 +22,13 @@ class StudentInput(BaseModel):
     study_hours_per_week: float = Field(..., ge=0, le=40)
     assignments_score: float = Field(..., ge=0, le=100)
     class_participation: float = Field(..., ge=1, le=10)
-    gpa: float = Field(..., ge=0, le=4)
+    gpa: float = Field(..., ge=0, le=1.0)
     quiz_average: float = Field(..., ge=0, le=100)
 
 
 class PredictionResponse(BaseModel):
     predicted_score: float
+    predicted_cgpa: float
     performance_category: str
     risk_level: str
     model: str
@@ -143,6 +144,7 @@ def predict(payload: StudentInput) -> PredictionResponse:
 
     return PredictionResponse(
         predicted_score=round(predicted_score, 1),
+        predicted_cgpa=round(predicted_score / 10, 2),
         performance_category=performance_category,
         risk_level=category_to_risk(performance_category),
         model=model_bundle.get("model_name", "Random Forest"),

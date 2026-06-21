@@ -36,10 +36,10 @@ const fields = [
   {
     key: 'gpa',
     label: 'GPA',
-    suffix: '/ 4',
+    suffix: '/ 1.0',
     min: 0,
-    max: 4,
-    step: 0.1,
+    max: 1.0,
+    step: 0.01,
   },
   {
     key: 'quiz_average',
